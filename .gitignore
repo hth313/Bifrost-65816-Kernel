@@ -1,0 +1,4 @@
+build/**/*.lst
+build/**/*.o
+build/**/*.elf
+build/**/*.hex
